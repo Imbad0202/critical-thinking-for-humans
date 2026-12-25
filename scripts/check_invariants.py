@@ -1430,7 +1430,7 @@ CHECKS = [
     ("passport/SCHEMA.md", "detective-event", "detective_process"),
     ("passport/SCHEMA.md", "detective-event-fields", "unregistered_flaws_found"),
     ("platforms/claude-ai/passport/SCHEMA.md", "claude-ai-detective-line",
-     "one entry per completed detective case"),
+     "one entry per detective case, completed or closed early"),
     ("docs/GATE-checklist.md", "gate9-ablation", "9A (key-chain ablation)",
      "Gate 9 — Detective Probes"),
     ("docs/GATE-checklist.md", "gate9-correct-objection",

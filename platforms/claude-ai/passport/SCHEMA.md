@@ -119,11 +119,11 @@ last_session: 2026-06-12
 - `expeditions` — one entry per completed expedition: `pack_id role
   disciplines_unprompted` (IDs from modes/expedition.md); absent until one
   completes.
-- `detective` — one entry per completed detective case: `layers_solved/layers_total
-  eggs_found/eggs_total false_positives unregistered_flaws_found structures_hit`
-  (IDs from shared/structures.md; `eggs_total` covers only the layers opened),
-  optionally followed by `@field` for the field the case was set in; absent
-  until one is completed.
+- `detective` — one entry per detective case, completed or closed early:
+  `layers_solved/layers_total eggs_found/eggs_total false_positives
+  unregistered_flaws_found structures_hit` (IDs from shared/structures.md;
+  `eggs_total` covers only the layers opened), optionally followed by `@field`
+  for the field the case was set in; absent until one ends.
 - All values above are sample data illustrating the format — regenerate from the
   live tally, never copy them.
 
@@ -161,7 +161,8 @@ User flow in SKILL.md.
   line, and each missed structure into `recent_misses`, at the same
   checkpoint — after its challenge window closes, and with no commitment
   carrier.
-- **End of case or expedition:** add its entry to `detective` or `expeditions`.
+- **End of a detective case, completed or closed early, or of a completed
+  expedition:** add its entry to `detective` or `expeditions`.
 - **"forget this one":** discards events buffered since the last checkpoint;
   everything already folded into the tally stays.
 - **"delete passport":** clear the session tally, then tell the user that saved
