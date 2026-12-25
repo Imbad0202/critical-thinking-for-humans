@@ -21,7 +21,7 @@ is `docs/GATE-checklist.md`.
 
 Contributors run the lints under bare `python3`, which may be 3.9 (see PR #7):
 no PEP 604 `X | Y` annotations, use `typing.Optional` / `typing.Union`. CI runs
-the suite on both 3.9 and 3.12.
+the Python lints and tests on both 3.9 and 3.12.
 
 ## Architecture
 
