@@ -262,8 +262,8 @@ One record per completed detective case (or one closed early via `enough for
 today`). Process metrics only — no grade.
 
 Fields: `layers_solved` (int), `layers_total` (int), `eggs_found` (int),
-`eggs_total` (int), `false_positives` (int — confirmed only, a call the coach
-inspected and found is sound against the G0 frame),
+`eggs_total` (int — in the layers opened), `false_positives` (int — confirmed
+only, a call the coach inspected and found is sound against the G0 frame),
 `unregistered_flaws_found` (int — correct user objections the answer key had
 missed; a generation-quality signal), `structures_hit` (array of the main-flaw
 structure IDs the user caught, one per solved layer (length = layers_solved),

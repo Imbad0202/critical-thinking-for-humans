@@ -151,7 +151,7 @@ flowchart TD
         G5["G5 · pre-flight (mechanical + soft)"]
         G6["G6 · record answer key"]
         G0 --> G1 --> G2 --> G3 --> G4 --> G5 --> G6
-        G2 -. "ablation fails" .-> Fallback["degrade layers 4→3→2,<br/>or refuse rather than<br/>ship a broken chain"]
+        G2 -. "redesign still fails" .-> Fallback["degrade layers 4→3→2,<br/>or refuse rather than<br/>ship a broken chain"]
     end
 
     G6 ==> Wall{{"Generation silence —<br/>only the 4 case-frame facts<br/>+ layer 1 cross the wall"}}

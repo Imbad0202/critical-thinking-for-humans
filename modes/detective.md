@@ -87,7 +87,7 @@ question ignored).
 The rejected framing is always the layer's own local question, measured
 against the stipulated G0 frame; the G0 frame itself is never the thing
 rejected (redline 1). A frame-rejection call on a layer whose framing is
-sound is resolved by the existing inspect-before-rule step above —
+sound is resolved by the existing inspect-before-rule step below —
 refusing the question is never rewarded as sophistication. A reframe layer's
 existence in a given case is never announced; tier and count limits live in
 Difficulty Knobs.
@@ -280,11 +280,11 @@ up front, not merely reframed as one reading at the close.
 G5.4's no-accidental-flaw — are where weak models break, because they
 self-certify rather than run the adversarial pass. Two defenses:
 
-1. **Fallback ladder at generation.** If the G2 ablation fails, degrade layers —
-   4→3→2 for standard/advanced, 2→refuse for intro. If the ablation still fails
-   at the floor, **refuse to generate**: tell the user no clean case can be built
-   right now and route to drill or scene. Refuse rather than ship a broken-chain
-   case.
+1. **Fallback ladder at generation.** If a redesigned skeleton still fails the G2
+   ablation, degrade layers — 4→3→2 for standard/advanced, 2→refuse for intro. If
+   the ablation still fails at the floor, **refuse to generate**: tell the user no
+   clean case can be built right now and route to drill or scene. Refuse rather
+   than ship a broken-chain case.
 2. **Runtime containment.** G5.4 (accidental flaws) is an LLM-defect-class
    problem: reduced, not eliminated, at generation time. The session-loop
    inspect-before-rule step is the actual safety net.
@@ -457,7 +457,7 @@ their IDs never enter `structures_hit`.
 
 **Close — four audit metrics (stated, not prosecuted; Data-as-Mirror):**
 - **depth** — deepest layer solved (all layers = case cracked);
-- **recall** — eggs found / total eggs;
+- **recall** — eggs found / total eggs in the layers opened;
 - **precision** — confirmed false positives only (a defect the coach inspected
   and found is sound against the G0 frame). An objection that turned out to be a
   real unregistered flaw is NOT a precision miss — it counts as a caught flaw,
@@ -466,9 +466,9 @@ their IDs never enter `structures_hit`.
   after their reveal; a repeat that inspection confirms failed also lands in
   **precision** — one act, related counts, stated together.
 
-The coach reveals each missed egg plainly and explains each confirmed false
-positive as why it is sound against the stipulated frame. Facts only, no
-extrapolation to character.
+The coach reveals each missed egg in an opened layer plainly and explains each
+confirmed false positive as why it is sound against the stipulated frame. Facts
+only, no extrapolation to character.
 
 **Repair-and-decide close (periodic, not per-case).** After the final key —
 never on an `enough for today` close, which stays a pressure-free tally

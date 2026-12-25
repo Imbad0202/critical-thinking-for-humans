@@ -353,9 +353,9 @@ The passport lives at `~/.ct-gym/` on your machine. It records:
 - **expedition:** process record per pack. Role taken, which disciplines you
   fired unprompted, whether you articulated the breakthrough.
 - **detective:** process record per case. Layers solved of total, eggs found of
-  total, confirmed false positives, any correct objections the case key had
-  missed, and the main-flaw structures hit (fed into the same per-structure
-  miss-log drill uses).
+  those in the layers you opened, confirmed false positives, any correct
+  objections the case key had missed, and the main-flaw structures hit (fed
+  into the same per-structure miss-log drill uses).
 - **The longitudinal mirror:** after enough sessions the passport summary will
   show you patterns no single session shows. For example: "4 of your last 5
   misses are sample_selection," with a citation to the record so you can read it

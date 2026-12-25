@@ -5,6 +5,20 @@ land under `## [Unreleased]`; release headings follow `## [X.Y.Z] - YYYY-MM-DD`,
 
 ## [Unreleased]
 
+- **One rule per behavior.** Where two passages gave different instructions for
+  the same moment, one is left. Expedition takes the role pick before it
+  presents the pack, and a forecaster's coach holds back every outcome still to
+  be forecast. A political false dilemma is ruled by the omitted-option test; a
+  missing opponent position stops the ruling only for a strawman. In scene,
+  `stuck` demonstrates the active track; stuck detection stays out of
+  correction turns. Drill no longer offers a lower tier when generation fails,
+  and sound-argument items no longer depend on model strength. Detective
+  redesigns a failed chain before it drops layers, and its recall counts only
+  the eggs in opened layers. The end of a case or an expedition is a named
+  checkpoint. The drill worked example and the scene graph example follow the
+  rules they illustrate, and two wrong step pointers are corrected. Two
+  invariant entries that pinned removed sentences are gone.
+
 - **Transfer stated as a hypothesis everywhere (#57).** `shared/structures.md`,
   `shared/manipulation-taxonomy.md` and `docs/ARCHITECTURE.md` no longer state
   naming or inoculation as a settled transfer mechanism; they now match the

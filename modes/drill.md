@@ -109,12 +109,11 @@ do not collapse them.
 - **Logging:** an `argument_sound` outcome, not a structure ID — `hit` when the
   user correctly judges the argument sound, miss when the user invents a flaw
   that is not there (the over-flagging tendency the passport surfaces
-  longitudinally; passport/SCHEMA.md). Gated to standard and advanced tiers and
-  stronger models (the numeracy-gate pattern): a weak model is more likely to
-  ship a "sound" item that is quietly flawed, so the refuse-rather-than-ship
-  floor applies with extra force here. This is drill's graded instance of the
-  same over-flagging discipline scene trains ungraded via the `not_fallacy`
-  ruling and its reverse-guards (modes/scene.md).
+  longitudinally; passport/SCHEMA.md). Gated to standard and advanced tiers
+  (the numeracy-gate pattern); the refuse-rather-than-ship floor applies with
+  extra force here. This is drill's graded instance of the same over-flagging
+  discipline scene trains ungraded via the `not_fallacy` ruling and its
+  reverse-guards (modes/scene.md).
 
 ### Defective-framing items (a keyed challenge to the question as posed)
 
@@ -353,10 +352,6 @@ For a reverse-guard instance (an ordinary item whose option set carries a
 verify the material affirmatively establishes the premise, so the
 premise-challenge option ends in a crisp disqualifier like any other
 distractor.
-The framing family never rides the g2 ladder into intro: if the fallback
-would drop a defective-framing item or a reverse-guard instance below
-standard tier, abandon the family for this item and generate an ordinary item
-instead.
 
 **g2. Weak-model fallback ladder.**
 If steps (c)–(g) fail the audit twice in a row for the same target structure,
@@ -366,12 +361,9 @@ the user's ability. Each rung resets the two-failure count:
 1. Reduce irrelevant material and simplify numbers while preserving the selected
    tier's structure, option count, and announcement rules. Do not add an
    unrequested hint or pre-teach that the tier forbids.
-2. Offer a lower tier per the Difficulty Knobs table only if the user chooses
-   it (redline 7). Without that choice, skip this rung; never silently lower the
-   tier, option count, or pre-teaching standard.
-3. Fall back to the structure's worked example shape (this file's Worked
+2. Fall back to the structure's worked example shape (this file's Worked
    Example) as a template and re-instantiate with fresh anchors.
-4. If the audit still fails, refuse to generate this item (per the pipeline
+3. If the audit still fails, refuse to generate this item (per the pipeline
    floor above): tell the user this structure isn't producing a clean item
    right now, and offer a different structure or a switch to scene mode.
 
@@ -769,9 +761,8 @@ Which option most weakens this conclusion?
 
 **Options:**
 
-(A) At Harwell, each of the three cohorts completed validated argument-evaluation
-assessments immediately before and after the module; average scores were
-unchanged under the same scoring standard.
+(A) The three cohorts' average scores on a validated argument-evaluation test did
+not change after the module.
 *(Key — `proxy_mismatch`: satisfaction and completion measure engagement, not the
 claimed outcome of improved argument-evaluation ability; the assessment evidence
 offers direct outcome evidence relevant to the improvement claim.)*
@@ -809,10 +800,10 @@ zero causal effect: the untreated outcome is still unknown. Structure: proxy
 mismatch (logged as `proxy_mismatch`).
 
 Distractor logic (plain labels in the session language; IDs shown here for authoring reference):
-- (B) irrelevant comparison — compares completion across participation regimes; a comparison that never touches whether skills improved.
-- (C) true but irrelevant — survey integrity concern, not a skill-outcome attack.
-- (D) out of scope — enrollment numbers never engage the evidential gap.
-- (E) weak proxy trap — more activity and satisfaction data dressed as outcome evidence; reinforces the mismatch rather than exposing it — it adds activity data without attacking the conclusion.
+- (B) returns to the completion rate in the evidence, but compares it across participation regimes and never touches whether skills improved — irrelevant comparison.
+- (C) raises an integrity concern about the survey in the evidence, but does not address whether the skill outcome was achieved — true but irrelevant.
+- (D) covers the same institute over the same three years, but enrollment numbers never engage the evidential gap — out of scope.
+- (E) sounds like confirmatory evidence, but adds activity and satisfaction data that reinforces the mismatch rather than exposing it — weak proxy trap.
 
 Transferable structure: proxy mismatch — the metric measured is not the outcome
 actually claimed; activity or satisfaction stands in for the real result.

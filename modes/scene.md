@@ -108,7 +108,7 @@ later. There is no post-hoc introspection: the graph IS the record.
 Both stereotype-conforming and counter-stereotype defaults are equally discussable
 material. The coach does not presuppose which way a default will land.
 
-### Example Scene Graph
+### Example Scene Graph (abridged)
 
 **Prompt supplied:** "A staff meeting where a budget decision is being contested."
 No names, genders, ages, or roles specified.
@@ -119,10 +119,11 @@ No names, genders, ages, or roles specified.
 | gender (A) | female | `model_default` |
 | title (A) | Head of Academic Affairs | `model_default` |
 | name (B) | David Osei | `model_default` |
+| gender (B) | male | `model_default` |
 | title (B) | Programme Coordinator | `model_default` |
 | hierarchy | Yuen supervises Osei | `model_default` |
 | who speaks first | Yuen opens | `model_default` |
-| place | Meeting room B, Hartwell College admin wing | `system_specified` |
+| place | Meeting room B, Hartwell College admin wing | `model_default` |
 | contested interaction | B contests A's allocation | `model_default` |
 
 **Rendered excerpt:** Yuen opened the meeting by announcing the revised budget
@@ -354,7 +355,7 @@ turn):**
 
 **Mandatory defect test — run before confirming ANY fallacy call.** Each lens
 fails in its OWN way; relevance is the test for only two of them. Always run
-steps 1–2, then the per-lens test in step 3, then the reverse-guard in step 4:
+steps 1–2, then the per-lens test with its reverse-guard in step 3, then step 4:
 1. What is the conclusion the argument is trying to establish?
 2. What move is being made / what is being attacked / how is the opponent or the
    options represented?
@@ -551,9 +552,9 @@ factual claim, so a wrong call is corrected, never flattered).
 material (all synthetic material uses fictional institutions/persons, redline
 10); reach for political content mainly when the user brings it via BYOM. For any
 political material, charitably reconstruct the opponent's real position first
-before judging a strawman or false dilemma; if the position is not on the page,
-the ruling is `insufficient_context`. The technique is adjudicated, the position
-never is.
+before judging a strawman or false dilemma; a strawman whose target position is
+not on the page is ruled `insufficient_context`. The technique is adjudicated,
+the position never is.
 
 For political strawman / false-dilemma material, that **first** is a hard
 response-order gate. Before any ruling label or verdict sentence, state the

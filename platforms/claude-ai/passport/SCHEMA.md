@@ -7,8 +7,8 @@ layers:
 
 1. **Session tally** — authoritative within one conversation. Events buffer in
    session context and are folded into a running tally at checkpoints (end of an
-   item; end of a scene — a frame or fallacy round's commitment and process
-   record flush
+   item, a detective case, or an expedition; end of a scene — a frame or
+   fallacy round's commitment and process record flush
    together; a configure round folds its process record alone, with no
    commitment carrier, after its challenge window closes). Nothing exists
    outside the conversation; this is what makes
@@ -121,8 +121,9 @@ last_session: 2026-06-12
   completes.
 - `detective` — one entry per completed detective case: `layers_solved/layers_total
   eggs_found/eggs_total false_positives unregistered_flaws_found structures_hit`
-  (IDs from shared/structures.md), optionally followed by `@field` for the field
-  the case was set in; absent until one is completed.
+  (IDs from shared/structures.md; `eggs_total` covers only the layers opened),
+  optionally followed by `@field` for the field the case was set in; absent
+  until one is completed.
 - All values above are sample data illustrating the format — regenerate from the
   live tally, never copy them.
 
@@ -160,6 +161,7 @@ User flow in SKILL.md.
   line, and each missed structure into `recent_misses`, at the same
   checkpoint — after its challenge window closes, and with no commitment
   carrier.
+- **End of case or expedition:** add its entry to `detective` or `expeditions`.
 - **"forget this one":** discards events buffered since the last checkpoint;
   everything already folded into the tally stays.
 - **"delete passport":** clear the session tally, then tell the user that saved

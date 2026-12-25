@@ -596,9 +596,6 @@ CHECKS = [
     ("modes/drill.md", "defective-framing-audit",
      "Defective-framing audit (defective-framing items and any item carrying",
      "Item Generation Pipeline"),
-    ("modes/drill.md", "defective-framing-no-intro-fallback",
-     "never rides the g2 ladder into intro",
-     "Item Generation Pipeline"),
     ("modes/detective.md", "detective-reframe-key-dependency",
      "the prior layer's key must be a necessary input to establishing the premise\n"
      "failure", "Layer Structure"),
@@ -1192,7 +1189,6 @@ CHECKS = [
     ("modes/drill.md", "compound-primary-logging", "never as a second event"),
     ("modes/drill.md", "commit-gate-safe-words",
      "one scaffold step about the stem or the structure vocabulary"),
-    ("modes/drill.md", "tier-option-count", "per the Difficulty Knobs table"),
     ("modes/drill.md", "tier-distractor-count", "intro: 2; standard/advanced: 4"),
     ("modes/scene.md", "observation-window-safe-words",
      "never a frame name or a reading of this scene"),
