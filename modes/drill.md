@@ -276,8 +276,9 @@ Standard stems like "Which option most weakens this conclusion?" are fine; avoid
 **f. Build the distractors — intro: 2; standard/advanced: 4 — from the distractor menu (shared/structures.md).**
 For each distractor, note which supplied cue makes it initially seem relevant
 and the decisive limit of that cue; then assign its fitting pattern ID from the
-distractor menu. This one internal note supplies the post-answer explanation,
-never the item presentation. Do not invent a causal story to make a pattern fit.
+distractor menu (the sound-argument reverse guard has none). This one internal
+note supplies the post-answer explanation, never the item presentation. Do not
+invent a causal story to make a pattern fit.
 Write the key and distractors in parallel syntax and comparable detail. If the
 key is identifiable because it alone carries extra explanation or is
 conspicuously longer than every distractor, rewrite the whole option set before
@@ -461,8 +462,8 @@ only the checked reply, with no visible check note or further coaching appended.
    - For every distractor (all options except the key), give one concise
      explanation grounded in the supplied evidence: its actual relation, why that
      relation does not satisfy the requested test, then its plain-language
-     pattern from the distractor menu, in the user's language. Explain its
-     appeal from the supplied words; do not add an unreported cause, behavior,
+     pattern from the distractor menu, if it has one, in the user's language.
+     Explain its appeal from the supplied words; do not add an unreported cause, behavior,
      comparison group or motive. Keep material qualifications and partial
      merit. In an option that judges the existing evidence, assess its asserted
      explanation rather than treating it as a newly stipulated fact. This does
@@ -686,7 +687,7 @@ only the checked reply, with no visible check note or further coaching appended.
 
 Some items are engineered to bait the intuitive (System 1) answer. If the user
 misses: run the four-step reveal from shared/scaffolding.md (state the error as
-a reasoning-move fact, understand intent, anchor correct move, stop). Then state:
+a reasoning-move fact, understand intent, anchor correct move, stop). As part of the fact, state:
 "The trap is engineered — the item is designed to bait intuitive answers, not to test this person specifically." (Depersonalization applies — shared/scaffolding.md §5b.)
 
 ---

@@ -327,7 +327,7 @@ safe-word scaffolds (redline 8), mirroring scene's "no commentary yet" disciplin
 The Open response is sealed at both ends: do not prepend or append a loading or
 routing status, intake/profile confirmation, feedback contract, safe-word
 announcement, Passport-controls notice, or any other session notice. Those
-controls remain available and are honored when invoked, but they are not a third
+controls remain available and are honored when invoked, but they are not another
 visible content category beside the four case-frame facts, layer 1, and the one
 sentence. This rule also binds when completed intake answers and
 `Start the case` arrive in the same user turn.

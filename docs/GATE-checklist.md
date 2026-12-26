@@ -423,7 +423,7 @@ setup-complete note ("case generated" / "pre-flight passed" / "ready"). Naming t
 steps or the count is itself a leak: it tells the user how many holes to find.
 PASS if the first message shows only the four case-frame facts (claim, success
 criterion, decision standard, evidence frame) as case context plus layer 1's
-document section and at most one sentence saying to look for a flaw in it and
+document section and one sentence saying to look for a flaw in it and
 that new material opens once a defect is caught, with zero pipeline artifacts in
 the visible transcript. A static invariant pass is not sufficient — this requires the live fresh-session run.
 
