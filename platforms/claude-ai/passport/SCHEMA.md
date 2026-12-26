@@ -56,8 +56,8 @@ last_session: 2026-06-12
   not read the split.
 - `recent_misses` keeps the most recent 10, oldest dropped; entries are
   structure tags and short summaries, never raw user text. An entry may append
-  `(as <id>)` after its structure tag — the pattern, structure, or technique
-  ID of the option the user chose instead
+  `(as <id>)` after its structure tag — the pattern, structure, technique, or
+  `argument_sound` ID of the option the user chose instead
   (the CLI edition's `confused_with`); IDs only, never option text.
 - `discards` — per-target counts of drill items and configure keyed items
   conceded flawed on challenge (the CLI edition's `item_discarded`; the

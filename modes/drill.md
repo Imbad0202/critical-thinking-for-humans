@@ -114,6 +114,11 @@ do not collapse them.
   extra force here. This is drill's graded instance of the same over-flagging
   discipline scene trains ungraded via the `not_fallacy` ruling and its
   reverse-guards (modes/scene.md).
+- **Reverse guard.** Ordinary `weaken` items may occasionally (standard and
+  advanced only) offer "none of the offered objections undermines the argument"
+  as a distractor, one with no distractor-menu pattern; choosing it there is the
+  miss, logged under the item's ordinary target with
+  `confused_with: argument_sound`.
 
 ### Defective-framing items (a keyed challenge to the question as posed)
 
@@ -549,7 +554,8 @@ only the checked reply, with no visible check note or further coaching appended.
    what the learner should check next. If explicitly asked, address such a
    question under its own evidence criterion rather than evading it.
    Then give the required record disposition and end the
-   response; step 6b governs settlement. There is no following teaching section.
+   response. A miss settles in step 6b; a hit settles with this ruling. There is
+   no following teaching section.
    A remaining round budget alone does not authorize a replacement item in
    this ruling reply. After a concession, wait for the learner's next turn to
    resume practice; do not append a fresh stem to the correction.
@@ -620,9 +626,9 @@ only the checked reply, with no visible check note or further coaching appended.
    longitudinal stats. The `item_discarded` event from step 6 is the only
    trace a conceded item leaves; it measures the generator, not the user, and
    never feeds step-(b) weighting. On a miss, also record `confused_with` —
-   the pattern, structure, or technique ID of the option the user actually
-   chose (ID only, never option text; passport/SCHEMA.md) — so later review
-   can tell a stable pairwise confusion from scattered wrong picks.
+   the pattern, structure, technique, or `argument_sound` ID of the option the
+   user actually chose (ID only, never option text; passport/SCHEMA.md) — so
+   later review can tell a stable pairwise confusion from scattered wrong picks.
    Record `elicitation` when the record makes it plain: `prompted` if a
    coach-delivered scaffold (a hint step or a stuck walk-through) preceded
    commitment on this item, else `independent` (passport/SCHEMA.md,
@@ -679,8 +685,8 @@ only the checked reply, with no visible check note or further coaching appended.
 ## Speed-Bump Items
 
 Some items are engineered to bait the intuitive (System 1) answer. If the user
-misses: run the four-step reveal from shared/scaffolding.md (understand intent,
-anchor correct move, state the error as a reasoning-move fact, stop). Then state:
+misses: run the four-step reveal from shared/scaffolding.md (state the error as
+a reasoning-move fact, understand intent, anchor correct move, stop). Then state:
 "The trap is engineered — the item is designed to bait intuitive answers, not to test this person specifically." (Depersonalization applies — shared/scaffolding.md §5b.)
 
 ---
