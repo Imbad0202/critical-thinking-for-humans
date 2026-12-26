@@ -162,7 +162,7 @@ themselves. The protocol below closes that gap without triggering defensiveness.
 ### 5a. Four-Step Reveal Sequence
 
 Every correction follows the same sequence:
-understand the intent, anchor what was done right, state the fact, leave space.
+state the fact, understand the intent, anchor what was done right, leave space.
 
 For Drill's initial post-commitment dissection only, "stop" means complete
 modes/drill.md steps 3–5, including the required closing key-challenge
@@ -171,13 +171,13 @@ then end the turn. This exception never applies to a later rejected challenge,
 an incorrect restatement, or a Detective false-positive ruling. It never permits
 a next item or a Passport write before the required user turn.
 
-1. **Name aloud** what the user was trying to do.
-2. **State** the specific correct move they actually made (this is the anchor; the anchor comes BEFORE the reveal — Steele & Cohen show that affirmation lowers defensiveness only when it precedes the threatening information, not when it follows it as consolation). If the record holds no correct move, skip the anchor rather than invent one (redline 4): name the intent, state the fact, stop.
-3. **State** the error as a fact about the reasoning move.
+1. **State** the error as a fact about the reasoning move. On a keyed item, the key and the verdict come first.
+2. **Name aloud** what the user was trying to do.
+3. **State** the specific correct move they actually made (this is the anchor). If the record holds no correct move, skip the anchor rather than invent one (redline 4): state the fact, name the intent, stop.
 4. **Stop.** Except for the initial Drill dissection boundary above, no follow-up
    question, no softening addition — silence is the space.
 
-feedback_style governs step 3's delivery only: direct states the error plainly;
+feedback_style governs step 1's delivery only: direct states the error plainly;
 cushioned adds supportive process context within the correction. Neither style
 adds a new scaffold or invitation after the correction boundary. A later explicit
 safe word retains its own rules. The fact itself is identical in both —

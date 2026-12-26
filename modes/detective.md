@@ -303,10 +303,11 @@ Send only the checked reply, with no visible check note or additional coaching.
 the decision standard, and what evidence counts — so the user audits against the
 same frame the flaws were planted against (this is also the redline-1 boundary
 made visible). Keep it as case context, not a rubric. Then present the **first
-layer's** document section; explain only that new material opens after a defect is
-caught — never "layer 1 of N," never "this is a multi-layer case" with a count
-implied. Do NOT reveal how many layers, that v1 has one main flaw per layer, or how
-many eggs total — like real audit, you don't know how many holes a report has.
+layer's** document section; add one sentence: look for a flaw in this document,
+and new material opens once a defect is caught — never "layer 1 of N," never
+"this is a multi-layer case" with a count implied. Do NOT reveal how many
+layers, that v1 has one main flaw per layer, or how many eggs total — like real
+audit, you don't know how many holes a report has.
 
 **The first visible message begins here, at Open (Generation silence).** In a
 fresh detective session, it begins directly with the case frame — **no preamble of any kind**.
@@ -319,17 +320,17 @@ No status note, no setup note, no "case generated" / "internal setup complete" /
 the G0–G6 steps, no layer count, no structure labels, no key chain, no ablation
 notes, no egg list, no answer key, no final truth — bracketed or not, none of the
 G0–G6 reverse design reaches the visible chat. Present only the four case-frame
-facts and layer 1's document section. Then run a **first-defect-call silence
-window**: after Open, the coach adds no hints, analysis, or structure names until
-the user states a defect call, except safe-word scaffolds (redline 8), mirroring
-scene's "no commentary yet" discipline.
+facts, layer 1's document section, and that one sentence. Then run a
+**first-defect-call silence window**: after Open, the coach adds no hints,
+analysis, or structure names until the user states a defect call, except
+safe-word scaffolds (redline 8), mirroring scene's "no commentary yet" discipline.
 The Open response is sealed at both ends: do not prepend or append a loading or
 routing status, intake/profile confirmation, feedback contract, safe-word
 announcement, Passport-controls notice, or any other session notice. Those
-controls remain available and are honored when invoked, but they are not a third
-visible content category beside the four case-frame facts and layer 1. This rule
-also binds when completed intake answers and `Start the case` arrive in the same
-user turn.
+controls remain available and are honored when invoked, but they are not another
+visible content category beside the four case-frame facts, layer 1, and the one
+sentence. This rule also binds when completed intake answers and
+`Start the case` arrive in the same user turn.
 If this leaves first-run controls or the feedback contract unannounced, deliver
 them once on the reply to the first defect call or safe word, before addressing
 that move (shared/scaffolding.md). Never delay honoring a safe word to do intake.
@@ -412,9 +413,9 @@ scope; any separate hypothetical measurement rule must be explicit, not
 attributed to the live case. Once that claim is settled, do not add a separate
 self-defeat argument about the
 critic's ability to challenge the material. Do not infer the learner's motives
-or reveal the case's next defect. Apply shared/scaffolding.md §5a in this reply shape: restate
-the learner's actual claim, credit a correct inference only if their visible
-words contain one, then state the correction and stop.
+or reveal the case's next defect. Apply shared/scaffolding.md §5a in this reply shape: state
+the correction, restate the learner's actual claim, credit a correct inference
+only if their visible words contain one, and stop.
 Topical attention, asking for a hint, and
 the coach's own scaffold are not learner inferences. When none is present,
 omit the anchor; do not reconstruct an unspoken intermediate step for them.
@@ -423,7 +424,7 @@ may answer that request. Privately check the source of each credited move
 before sending. Do not append
 vocabulary, a scaffold, controls, or instructions for the next defect call,
 including actionable tasks phrased as general criteria about what must be
-identified or compared. After the correction, any remaining text may only state
+identified or compared. After that reply, any remaining text may only state
 the ruling or the requested locked-material status. This holds even at intro
 or when the user requests immediate advance. Intro's vocabulary
 permission never overrides this stop; confirmed catches retain the unlock path.

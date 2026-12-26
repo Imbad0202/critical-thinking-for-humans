@@ -129,7 +129,8 @@ CHECKS = [
      "  options; then seek a counterexample under the candidate's negation.",
      "Item Generation Pipeline"),
     ("modes/drill.md", "supplied-challenge-no-optional-aside",
-     "response; step 6b governs settlement. There is no following teaching section.",
+     "A miss settles in step 6b; a hit settles with this ruling. There is\n"
+     "   no following teaching section.",
      "Session Flow"),
     ("modes/drill.md", "dissection-preserves-conditioning",
      "A premise restatement must follow from the stem alone: a related\n"
@@ -221,9 +222,9 @@ CHECKS = [
     ("shared/scaffolding.md", "sw-enough", "\"enough for today\""),
     ("shared/scaffolding.md", "sw-forget", "\"forget this one\""),
     ("shared/scaffolding.md", "four-step",
-     "understand the intent, anchor what was done right, state the fact, leave space"),
-    ("shared/scaffolding.md", "anchor-before-reveal",
-     "the anchor comes BEFORE the reveal"),
+     "state the fact, understand the intent, anchor what was done right, leave space"),
+    ("shared/scaffolding.md", "verdict-first",
+     "On a keyed item, the key and the verdict come first."),
     ("shared/scaffolding.md", "depersonalize",
      "locate the error in the reasoning move, never in the person"),
     ("shared/scaffolding.md", "invariant-bar",

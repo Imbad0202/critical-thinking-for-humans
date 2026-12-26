@@ -5,6 +5,14 @@ land under `## [Unreleased]`; release headings follow `## [X.Y.Z] - YYYY-MM-DD`,
 
 ## [Unreleased]
 
+- **One order for each case (#67).** The "none of the offered objections
+  undermines the argument" option may now appear as a distractor on ordinary
+  `weaken` items (`confused_with: argument_sound`), so it no longer marks the
+  sound item. Every correction states the fact first, the key and verdict on a
+  keyed item, before the intent and the anchor. The detective opening says in one
+  sentence to look for a flaw and that new material opens once one is caught.
+  After a challenge, a miss settles in step 6b and a hit with the ruling.
+
 - **One rule per behavior.** Where two passages gave different instructions for
   the same moment, one is left. Expedition takes the role pick before it
   presents the pack, and a forecaster's coach holds back every outcome still to

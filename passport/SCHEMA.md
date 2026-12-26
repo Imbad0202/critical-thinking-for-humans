@@ -193,7 +193,8 @@ structure (an over-flag is not a weak spot in any one structure).
 
 Optional `confused_with` field: the ID of the option the user actually chose —
 a pattern ID from the distractor menu (shared/structures.md), a structure ID,
-or — on a `manipulation_spot` miss — a technique ID
+`argument_sound` (the "none of the offered objections" option on an ordinary
+item), or — on a `manipulation_spot` miss — a technique ID
 (shared/manipulation-taxonomy.md).
 `confused_with` carries IDs only, never option text; the privacy register is
 unchanged. Absent on events written before the field existed; derivable going
