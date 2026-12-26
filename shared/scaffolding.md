@@ -116,7 +116,7 @@ the controls and feedback contract on the first reply after the user's first
 defect call (or safe word), before responding to that move. Never put notices in
 the sealed Open response; do not require an extra setup-confirmation turn.
 
-- `"stuck"` — switch to demonstration mode: full walkthrough of a DIFFERENT isomorphic case, then return to the original item. The user watches the process on neutral material before re-engaging. In scene mode the demonstration is a short parallel scene on neutral material: the coach walks one frame reading end-to-end on it, then returns to the live scene. In a scene configure round the demonstration is a parallel mini-decision instead — one information ask walked end-to-end — never a frame reading (modes/scene.md carries the details).
+- `"stuck"` — switch to demonstration mode: full walkthrough of a DIFFERENT isomorphic case, then return to the original item. The user watches the process on neutral material before re-engaging. In scene mode the demonstration stays in the active track: on short neutral material the coach walks one move end-to-end — a frame reading, a fallacy lens's defect test, or, in a configure round, one information ask on a parallel mini-decision — then returns to the live scene (modes/scene.md carries the details).
 - `"hint"` — one scaffold step only, never the answer. Give one player operation, then stop. For example, ask for a comparison OR
   a calculation, not that operation followed by an interpretation of its result.
   Do not append a second task or a control menu; another hint needs another user turn.
@@ -133,7 +133,8 @@ The mode files carry the window-specific scaffold content.
 
 ## 4. Stuck Detection
 
-Do not wait for the safe word. Proactive downshift when signals accumulate:
+Do not wait for the safe word. Outside a correction turn, which ends at its stop
+(§5a), downshift proactively when signals accumulate:
 
 **Signals**: answers shrinking toward single words, repeated "I don't know" without
 elaboration, perfunctory or deflecting replies, same wrong move made twice in a row.

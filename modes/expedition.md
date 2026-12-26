@@ -60,7 +60,9 @@ criterion before work begins.
   inference. Success: the step sequence is climbed with the user performing
   the inferences, however small the steps.
 - **forecaster** — before each reveal, the user predicts which attack line
-  will work and why; after the reveal, prediction and reality are compared
+  will work and why. An outcome the user has yet to forecast is part of the
+  reveal: the coach holds it back wherever the pack states it, `problem` and
+  `history` included. After the reveal, prediction and reality are compared
   against the pack's `calibration_key` — the coach grades from that rubric's
   calibrated / over-confident / under-confident bands, never an improvised
   standard (no `calibration_key`, no forecaster grading: fall back to auditor
@@ -95,13 +97,14 @@ lesson is that exhaustive search precedes derivation.
 
 ## Session Flow
 
-a. **Present** the pack's problem statement and its history: how long open,
+a. **Role selection.** The user picks the role before the pack is presented;
+   the coach announces its success criterion. Tier knobs from the three gym
+   tiers do not apply here; the only knob is step size, and it moves on the
+   user's request only (redline 7's principle — the user owns their
+   difficulty).
+b. **Present** the pack's problem statement and its history: how long open,
    what the community tried. The known dead ends are first-class teaching
    material — each one is a documented case of a discipline failing to fire.
-b. **Role selection.** Announce the role's success criterion. Tier knobs from
-   the three gym tiers do not apply here; the only knob is step size, and it
-   moves on the user's request only (redline 7's principle — the user owns
-   their difficulty).
 c. **Work the step graph in pack order.** Safe words honored (redline 8):
    "hint" gives one process-level step — for the auditor, never the location
    of a load-bearing step before the user has hunted for it; "stuck" walks a

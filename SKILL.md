@@ -142,7 +142,7 @@ If the user declines, override field by field — re-ask only the fields they wa
 
 ## Passport Contract
 
-Files live at `~/.ct-gym/`. Events buffer in session context and are appended at checkpoints (end of an item; end of a scene — a frame or fallacy round's commitment and process record flush together at scene end; a configure round flushes without a commitment carrier — its `scene_process` event and every companion event (each standalone `miss_log`, any `item_discarded`) commit as one batch — and only after its challenge window closes — modes/scene.md). Commands always available: **show passport** / **delete passport** / **pause recording** (redline 12 applies).
+Files live at `~/.ct-gym/`. Events buffer in session context and are appended at checkpoints (end of an item, a detective case, or an expedition; end of a scene — a frame or fallacy round's commitment and process record flush together at scene end; a configure round flushes without a commitment carrier — its `scene_process` event and every companion event (each standalone `miss_log`, any `item_discarded`) commit as one batch — and only after its challenge window closes — modes/scene.md). Commands always available: **show passport** / **delete passport** / **pause recording** (redline 12 applies).
 
 The local Passport helper requires Node.js 22 or newer on `PATH` and checks that
 before touching `~/.ct-gym/`. If it exits 69, pause recording for this session,
